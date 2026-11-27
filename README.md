@@ -22,4 +22,5 @@ Workflow публикует ветку main. Адрес: https://Vlad-Vershinin.
 
 Предыдущая версия react-lessons сохранена в legacy/.
 
-Рабочая тетрадь использует JavaScript и JSX, без TypeScript.
+Оболочка рабочей тетради использует TypeScript; решения упражнений написаны на JavaScript и JSX.
+

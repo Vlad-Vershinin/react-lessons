@@ -1,10 +1,14 @@
-import PageLayout from './components/PageLayout/PageLayout.jsx';
+import PageLayout from './components/PageLayout/PageLayout.tsx';
 import { HashRouter } from 'react-router';
 import 'react-resizable/css/styles.css';
 import './App.css';
+
 function App() {
-    return (<HashRouter>
+  return (
+    <HashRouter>
       <PageLayout />
-    </HashRouter>);
+    </HashRouter>
+  );
 }
+
 export default App;
