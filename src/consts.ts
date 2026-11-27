@@ -112,6 +112,11 @@ const paths = [
   { path: '/styling/css-modules-composes-files', title: 'Команда composes для файлов в CSS modules в React', chapter: 'Стилизация' },
   { path: '/project/checklist', title: 'Проект Чеклист в React', chapter: 'Проекты' },
   { path: '/project/notepad', title: 'Проект Блокнот в React', chapter: 'Проекты' },
+  { path: '/supreme/hooks/context', title: '8. Контекст', chapter: 'Высший учебник: хуки' },
+  { path: '/supreme/hooks/use-context', title: '9. useContext', chapter: 'Высший учебник: хуки' },
+  { path: '/supreme/hooks/context-update', title: '10. Обновление контекста', chapter: 'Высший учебник: хуки' },
+  { path: '/supreme/hooks/use-ref', title: '12. useRef', chapter: 'Высший учебник: хуки' },
+  { path: '/supreme/hooks/use-ref-dom', title: '13. useRef для DOM', chapter: 'Высший учебник: хуки' },
 ];
 
 const pathToPascalCase = (path: string) => {

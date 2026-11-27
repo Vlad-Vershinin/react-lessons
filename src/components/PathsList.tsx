@@ -1,4 +1,5 @@
 import { Routes, Route } from 'react-router';
+import { Context, UseContext, ContextUpdate, UseRef, UseRefDom } from './exercises/supreme/lessons.jsx';
 
 import BasisIntro from './exercises/001-BasisIntro/001-BasisIntro';
 import BasisInstall from './exercises/002-BasisInstall/002-BasisInstall';
@@ -116,6 +117,11 @@ import ProjectNotepad from './exercises/112-ProjectNotepad/112-ProjectNotepad';
 function PathsList() {
   return (
     <Routes>
+      <Route path="/supreme/hooks/context" element={<Context />} />
+      <Route path="/supreme/hooks/use-context" element={<UseContext />} />
+      <Route path="/supreme/hooks/context-update" element={<ContextUpdate />} />
+      <Route path="/supreme/hooks/use-ref" element={<UseRef />} />
+      <Route path="/supreme/hooks/use-ref-dom" element={<UseRefDom />} />
       <Route path={'/basis/intro'} element={<BasisIntro />} />
       <Route path={'/basis/install'} element={<BasisInstall />} />
       <Route path={'/basis/devtools'} element={<BasisDevtools />} />
